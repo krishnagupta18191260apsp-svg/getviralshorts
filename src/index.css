@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: #09090f;
+    color: #ffffff;
+    font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.02);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 42, 133, 0.35);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 240, 255, 0.55);
+}
+
+/* Neon Glassmorphism Utilities */
+.glass-panel {
+  @apply backdrop-blur-xl bg-white/[0.045] border border-white/10 shadow-[0_8px_40px_rgba(0,0,0,0.55)];
+}
+
+.glass-panel-hover {
+  @apply transition-all duration-200 hover:bg-white/[0.075] hover:border-white/20;
+}
+
+.studio-gradient-text {
+  background: linear-gradient(95deg, #ff2a85 0%, #ffb800 48%, #00f0ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.studio-button-gradient {
+  background: linear-gradient(135deg, #ff2a85 0%, #ff5e62 50%, #ffb800 100%);
+}
+
+
+.studio-grid-bg {
+  background-image:
+    radial-gradient(circle at 18% 12%, rgba(255, 42, 133, 0.16), transparent 36%),
+    radial-gradient(circle at 82% 18%, rgba(0, 240, 255, 0.13), transparent 34%),
+    radial-gradient(circle at 50% 90%, rgba(255, 184, 0, 0.08), transparent 40%),
+    linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 48px 48px, 48px 48px;
+}
