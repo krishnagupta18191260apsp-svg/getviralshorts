@@ -2,10 +2,10 @@
 
 Shorts Studio turns long gameplay or creator videos (up to 3 hours) into vertical 9:16 YouTube Shorts on your own computer using native FFmpeg, face-cam layouts, and word-level speech captions. An optional Story Mode groups connected moments into a single narrative clip sequence with custom AI-written hooks.
 
-> _Screenshot placeholders: replace these paths with screenshots captured from your running app before publishing._
->
-> `![Shorts Studio upload and layout preview](docs/screenshot-preview.png)`
-> `![Shorts Studio generated Short player](docs/screenshot-output.png)`
+![Shorts Studio upload and layout preview](docs/screenshot-preview.png)
+
+![Shorts Studio generated Short player](docs/screenshot-output.png)
+
 
 ---
 
@@ -29,8 +29,8 @@ Shorts Studio turns long gameplay or creator videos (up to 3 hours) into vertica
 2. **Download this project**
    - Using Git:
      ```bash
-     git clone https://github.com/<your-username>/<your-repo>.git
-     cd <your-repo>
+     git clone https://github.com/krishnagupta18191260apsp-svg/getviralshorts.git
+     cd getviralshorts
      ```
    - Or click **Code -> Download ZIP** on GitHub, unzip it, and `cd` into the unzipped folder in Terminal / Command Prompt.
 
