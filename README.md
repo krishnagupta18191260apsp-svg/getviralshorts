@@ -9,6 +9,22 @@ Shorts Studio turns long gameplay or creator videos (up to 3 hours) into vertica
 
 ---
 
+## Quick Install (one command)
+
+**Mac or Ubuntu/Debian Linux** (open Terminal and paste):
+
+```bash
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/krishnagupta18191260apsp-svg/getviralshorts/main/install.sh)"
+```
+
+**Windows 10/11** (open PowerShell and paste; this installer is untested):
+
+```powershell
+irm https://raw.githubusercontent.com/krishnagupta18191260apsp-svg/getviralshorts/main/install.ps1 | iex
+```
+
+This installs Git, Node.js, Python 3.12 and ffmpeg if missing, downloads the project, runs setup and starts the app. The first run downloads several GB of AI models and can take 10 to 30+ minutes. It prints a localhost link; open it in your browser. To start it again later: `cd ~/getviralshorts && ./start.sh` (Windows: `cd $HOME\getviralshorts; .\start.bat`). Prefer to do it step by step? Use the manual instructions below.
+
 ## System Requirements
 
 - **Computer:** A reasonably recent Mac, Windows, or Linux computer (multi-core CPU recommended)
